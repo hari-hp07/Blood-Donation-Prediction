@@ -1,5 +1,10 @@
 # Blood-Donation-Prediction
 
+## Datasets
+Due to GitHub's file size limits, both dataset files (`Warm_Up_Predict_Blood_Donations_-_Traning_Data.csv` and `Warm_Up_Predict_Blood_Donations_-_Traning_Data.xlsx`) are hosted in GitHub Releases:
+* [Download All Datasets (GitHub Releases)](https://github.com/hari-hp07/Blood-Donation-Prediction/releases/tag/DATASETS)
+*
+
 This repository contains a comprehensive machine learning project designed to predict blood donation behaviors using historical donor data (recency, frequency, and tenure). 
 
 ## 📋 Table of Contents
